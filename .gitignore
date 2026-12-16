@@ -1,0 +1,24 @@
+# Dependencies and package-manager output
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Archives and temporary files
+*.zip
+*.tmp
+*.log
+.cache/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Netlify local state and secrets
+.netlify/
+.env
+.env.*
+
+# NOTE: dist/ is intentionally committed — Netlify serves it directly with no build step.
