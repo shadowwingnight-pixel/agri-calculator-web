@@ -1,0 +1,15 @@
+# Static site: no build step. dist/agri-calculator.js is committed (run `npm run build` locally after editing src/).
+[build]
+  publish = "."
+
+# Always fetch the latest service worker so updates reach users promptly.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
