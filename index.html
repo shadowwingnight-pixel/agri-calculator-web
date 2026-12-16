@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d4a33">
+  <meta name="description" content="AgriCalculator by Ecoh — practical agricultural calculators for farmers, agriculture students and professionals. Free, no login, works on mobile.">
+  <title>AgriCalculator by Ecoh · Smart Calculations. Better Farming.</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#calculators">Skip to calculators</a>
+
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="AgriCalculator by Ecoh, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 5-3 8-8 7Z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 6 7 5.5Z"/></svg></span>
+        <span class="brand-text"><b>AgriCalculator</b><small>by Ecoh</small></span>
+      </a>
+      <nav class="topnav" aria-label="Primary"><a href="#calculators">Calculators</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <p class="eyebrow">AgriCalculator by Ecoh</p>
+      <h1>Smart calculations.<br><span>Better farming.</span></h1>
+      <p class="hero-lead">A collection of practical agricultural calculators designed for farmers, agriculture students and professionals.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calculators">Explore Calculators <span aria-hidden="true">→</span></a>
+        <p class="hero-meta">Free <span aria-hidden="true">•</span> No Login <span aria-hidden="true">•</span> Works on Mobile</p>
+      </div>
+    </section>
+
+    <section class="calculators shell" id="calculators" aria-labelledby="calculators-title">
+      <div class="section-head">
+        <p class="eyebrow">Calculators</p>
+        <h2 id="calculators-title">Choose a calculator</h2>
+        <p>Eight focused tools for everyday farm planning. Each one shows the formula it uses.</p>
+      </div>
+      <div class="calculator-grid" id="calculator-grid"></div>
+    </section>
+
+    <section class="workspace-section" id="workspace" aria-labelledby="workspace-title" hidden>
+      <div class="shell workspace">
+        <button class="back-link" type="button" id="back-button"><span aria-hidden="true">←</span> Back to Calculators</button>
+        <div class="workspace-heading">
+          <span class="workspace-icon" id="workspace-icon" aria-hidden="true"></span>
+          <div>
+            <h2 id="workspace-title" tabindex="-1">Calculator</h2>
+            <p id="workspace-subtitle"></p>
+          </div>
+        </div>
+        <div class="calculator-panel" id="calculator-panel"></div>
+      </div>
+    </section>
+
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <div class="about-card">
+        <h2 id="about-title">Know the number. Grow with clarity.</h2>
+        <div>
+          <p>AgriCalculator turns everyday agricultural formulas into a calm, simple workspace. Every calculation runs on your device — no account, no data sent anywhere, and it keeps working offline once loaded.</p>
+          <p class="about-note">Results are planning estimates. Use them alongside soil tests, local agronomy recommendations, irrigation design information and product labels.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <p class="footer-brand">AgriCalculator <small>by Ecoh</small></p>
+        <p class="footer-tagline">Smart Calculations. Better Farming.</p>
+      </div>
+      <p class="footer-credit">Developed by <strong>ANBU UDHAYA SELVAN</strong></p>
+    </div>
+  </footer>
+
+  <script src="dist/agri-calculator.js" defer></script>
+</body>
+</html>
