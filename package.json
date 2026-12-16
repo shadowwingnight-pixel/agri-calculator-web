@@ -1,0 +1,9 @@
+{
+  "name": "agri-calculator-by-ecoh",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test tests/calculations.test.js"
+  }
+}
